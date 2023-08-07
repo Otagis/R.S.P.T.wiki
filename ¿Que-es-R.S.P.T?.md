@@ -1,1 +1,0 @@
-R.S.P.T es un videojuego en el cual el jugador tendrá que aguantar la mayor cantidad de tiempo posible en una partida completando los distintos micro juegos dentro de esta. El jugador contara con cuatro vidas si el jugador no logra completar el micro juego en el momento se le restara una de sus cuatro vidas, si el jugador pierde todas el juego termina.
