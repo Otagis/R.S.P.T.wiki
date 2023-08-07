@@ -1,7 +1,3 @@
-**Documentación de Desarrollo**
-
-https://docs.google.com/document/d/1r5nwfVRKrJd9vD1Sf_3wuPGeMzMWtc5CNR9G_CI8tWI/edit?usp=sharing
-
 **Documentación de Arte**
 
 https://docs.google.com/document/d/1Ev41S4U6NhlS_eN6obRnjDw3-sy70f_8UMPsVJvgvfU/edit?usp=sharing
