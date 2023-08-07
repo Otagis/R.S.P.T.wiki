@@ -8,15 +8,25 @@ R.S.P.T usa un control creado en Arduino para jugarse (también se puede usar un
 
 ### ¿Cuáles son los micro juegos que contiene el juego?
 
-Super OTAG Run
+**Super OTAG Run**
 
-Does this speaker work?
+El jugador corre de forma automatica y su meta es llegar hasta un punto determinado una vez llega existe la posibilidad de que si la partida este avanzada el jugador tenga que hacer bactracking y llegar hasta el principio para terminar el minijuego, no habra aviso cuando esto ocurra.
 
-3 seconds at OTAG
+**Does this speaker work?**
 
-This is why I will never have a job
+Regular 3 perillas en una posicion en pantalla al azar a un nivel determinado al azar en la pantalla antes de que se acabe e tiempo. A veces las perillas cambiaran de posicion pero se podran diferenciar por sus numeros correspondientes.
 
-Cloudy with a chance of asteroids
+**3 seconds at OTAG**
+
+Se utilizara un switch para apagar una luz antes de que otag entre al cuarto, Otag puede entrar desde diferentes lugares de la habiacion: ventana, puerta, un cuadro.
+
+**This is why I will never have a job**
+
+Balancear comida en un plato y aguantar hasta que el tiempo termine.
+
+**Cloudy with a chance of asteroids**
+
+En este minijuego el jugador tendrá que controlar al personaje principal usando el joystick para evitar los meteoritos que caen del cielo. Estos proyectan una sombra que indican donde caerán y el jugador tendrá que ir a las zonas donde no hay sombra. Mientras mas se avance habra mas meteoritos y menos tiempo para reaccionar a ellos.
 
 
 
