@@ -31,3 +31,11 @@ En este minijuego el jugador tendrá que controlar al personaje principal usando
 ### ¿Como se que funcion del control tengo que usar?
 
 La pantalla de transicion entre cada micro juego tendra una imagen del control el cual especificara que funcion va a ser usada asi el jugador se podra hacer una idea de cual es el micro juego que tendra que superar.
+
+### Magic moments
+
+Cada microjuego tendra algo que lo hara resaltar y gustara al jugador, algunos ejemplos son: "Super OTAG Run" tendra un sound effect cuando el jugador salte y otro cuando se deslice pero solo se reproducira si el jugador supera ese obstaculo, tambien "Does this speaker work?" resaltara con un aura dorada a cada una de las perillas que se hayan calibrado perfectamente y "This is why I will never have job" te dara puntos extras por no tirar una sola cosa del plato.
+
+### Pilares de diseño
+
+R.S.P.T es un juego al estilo de los micro juegos de Wario Ware que busca ser dificil y recompensara si uno demuestra su experiencia en el juego, esto por el sistema de puntaje el cual aumentara cuando uno llegue mas lejos.  
