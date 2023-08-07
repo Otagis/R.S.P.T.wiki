@@ -28,5 +28,6 @@ Balancear comida en un plato y aguantar hasta que el tiempo termine.
 
 En este minijuego el jugador tendrá que controlar al personaje principal usando el joystick para evitar los meteoritos que caen del cielo. Estos proyectan una sombra que indican donde caerán y el jugador tendrá que ir a las zonas donde no hay sombra. Mientras mas se avance habra mas meteoritos y menos tiempo para reaccionar a ellos.
 
+### ¿Como se que funcion del control tengo que usar?
 
-
+La pantalla de transicion entre cada micro juego tendra una imagen del control el cual especificara que funcion va a ser usada asi el jugador se podra hacer una idea de cual es el micro juego que tendra que superar.
